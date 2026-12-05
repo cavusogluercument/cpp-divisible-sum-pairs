@@ -1,0 +1,28 @@
+
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Divisible Sum Pairs - C++ Debug",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/divisible_sum_pairs",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "gdb",
+            "preLaunchTask": "build",
+            "windows": {
+                "program": "${workspaceFolder}/divisible_sum_pairs.exe",
+                "externalConsole": true
+            },
+            "osx": {
+                "MIMode": "lldb",
+                "miDebuggerPath": "lldb"
+            }
+        }
+    ]
+}
