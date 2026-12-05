@@ -1,0 +1,44 @@
+
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build",
+            "type": "process",
+            "command": "g++",
+            "args": [
+                "-std=c++17",
+                "-Wall",
+                "-Wextra",
+                "-Wpedantic",
+                "-g",
+                "${workspaceFolder}/src/divisible_sum_pairs.cpp",
+                "-o",
+                "${workspaceFolder}/divisible_sum_pairs"
+            ],
+            "windows": {
+                "args": [
+                    "-std=c++17",
+                    "-Wall",
+                    "-Wextra",
+                    "-Wpedantic",
+                    "-g",
+                    "${workspaceFolder}/src/divisible_sum_pairs.cpp",
+                    "-o",
+                    "${workspaceFolder}/divisible_sum_pairs.exe"
+                ]
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "detail": "Build the C++17 Divisible Sum Pairs application."
+        }
+    ]
+}
