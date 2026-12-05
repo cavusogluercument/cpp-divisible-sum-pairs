@@ -1,6 +1,6 @@
 
 # C++ Divisible Sum Pairs
-
+[![C++ CI](https://github.com/cavusogluercument/cpp-divisible-sum-pairs/actions/workflows/ci.yml/badge.svg)](https://github.com/cavusogluercument/cpp-divisible-sum-pairs/actions/workflows/ci.yml)
 ![C++](https://img.shields.io/badge/C%2B%2B-17-blue)
 ![Build](https://img.shields.io/badge/Build-GNU%20Make-orange)
 ![License](https://img.shields.io/badge/License-MIT-green)
