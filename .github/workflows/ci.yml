@@ -35,9 +35,18 @@ jobs:
 
       - name: Set up MinGW on Windows
         if: runner.os == 'Windows'
-        uses: egor-tensin/setup-mingw@v2
+        uses: msys2/setup-msys2@v2
         with:
-          platform: x64
+          msystem: UCRT64
+          update: true
+          install: mingw-w64-ucrt-x86_64-gcc
+          location: C:\msys64
+
+      - name: Add MinGW to PATH
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          "C:\msys64\ucrt64\bin" >> $env:GITHUB_PATH
 
       - name: Check compiler version
         run: g++ --version
